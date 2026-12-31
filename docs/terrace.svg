@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" width="1440" height="860">
+<title>海边露台 · 硅基看图示例插画</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#34889a"/><stop offset=".72" stop-color="#acded3"/><stop offset="1" stop-color="#f7e3b5"/></linearGradient>
+<linearGradient id="sea" x2=".15" y2="1"><stop stop-color="#51988d"/><stop offset="1" stop-color="#005b66"/></linearGradient>
+<linearGradient id="stone" x2="1" y2=".15"><stop stop-color="#ebc39f"/><stop offset=".6" stop-color="#fff1ce"/><stop offset="1" stop-color="#ffedc1"/></linearGradient>
+<linearGradient id="shade" x2=".8" y2="1"><stop stop-color="#672c28"/><stop offset="1" stop-color="#c65935"/></linearGradient>
+<pattern id="slats" width="17" height="200" patternUnits="userSpaceOnUse"><rect width="17" height="200" fill="#342e29"/><rect width="5" height="200" fill="#a65530"/></pattern>
+<filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".63" numOctaves="3" stitchTiles="stitch"/></filter>
+<g id="cypress"><path d="M0 0Q-38 -21 -4 -214 Q1 -244 6 -211 Q44 -4 0 0" fill="#173c39"/><path d="M0 0Q37 -24 2 -216 L9 -89Z" fill="#44634b"/><path stroke="#1e3834" stroke-width="4" d="M0 8L4 -56"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0H1440V585H0Z"/>
+<circle cx="954" cy="247" r="108" fill="#ffdd98"/>
+<path fill="#73a69c" d="M0 490L241 356 539 430 723 394 802 420 1075 316 1354 442 1440 460V546H0Z"/>
+<path fill="#397779" d="M0 526L316 438 418 400 826 494 948 460 1153 383 1202 403 1440 312V546H0Z"/>
+<path fill="url(#sea)" d="M0 514H1440V860H0Z"/>
+<path d="M721 530H1077 M785 551H1163 M893 565H992 M721 603H1022 M1023 585H1214 M963 655H1440 M556 709H844" stroke="#c7e3c0" opacity=".55" stroke-width="3"/>
+<path fill="#f0c184" d="M0 679L1186 588 1440 648V860H0Z"/>
+<path fill="#df8759" d="M540 772L1440 695V860H158Z"/>
+<path fill="#ffda9c" d="M888 860L1440 706V860Z"/>
+<path d="M0 0H411V601L0 724Z" fill="#f7c785"/>
+<path fill="#e4824c" d="M411 0L741 103V589L411 601Z"/>
+<path fill="url(#shade)" d="M0 168L381 243V632L0 744Z"/>
+<path fill="url(#slats)" d="M0 339L321 362V606L0 671Z"/>
+<path fill="#a6462a" d="M0 339L335 364 668 302 266 213 0 196Z"/>
+<path fill="url(#stone)" fill-rule="evenodd" d="M316 242L835 175V644L316 729ZM409 700V468C409 237 735 214 735 438V646Z"/>
+<path fill="url(#shade)" fill-rule="evenodd" d="M409 700V468C409 237 735 214 735 438V646L693 627V453C693 275 474 297 474 481V666Z"/>
+<path fill="#a6442c" d="M835 175L900 226V621L835 644Z"/>
+<path fill="url(#stone)" d="M0 120L652 47 991 125 337 247 0 198Z"/>
+<path fill="#fcebcc" d="M0 120L337 192 991 125V173L337 247 0 198Z"/>
+<path fill="#f8a66b" d="M0 120L337 192V247L0 198Z"/>
+<path fill="#733127" d="M835 191L991 173 901 242Z"/>
+<path fill="#ac4e31" d="M0 744L317 659V729L0 825Z"/>
+<path fill="#7c3525" d="M317 729L835 644 1317 734 776 860H0V825Z"/>
+<path fill="#f7cd91" d="M340 746L834 663 989 690 499 788Z"/>
+<path fill="#c17042" d="M499 788L989 690V707L499 806Z"/>
+<path fill="#facf9a" d="M499 806L989 707 1078 723 584 829Z"/>
+<path fill="#9d4c32" d="M584 829L1078 723V740L584 847Z"/>
+<path fill="#ffdb9e" d="M584 847L1078 740 1174 762 735 860H640Z"/>
+<use href="#cypress" transform="translate(1243 637) scale(1.51)"/>
+<use href="#cypress" transform="translate(1319 651) scale(1.22)"/>
+<use href="#cypress" transform="translate(1163 630) scale(.8)"/>
+<use href="#cypress" transform="translate(591 613) scale(.75)"/>
+<path d="M1163 633L1440 705 1319 649 1243 635Z" fill="#a35030"/>
+<path d="M1005 111q12 -9 22 0q4 -13 19 -16M1058 139q9 -7 16 0q5 -10 15 -12" fill="none" stroke="#245261" stroke-width="3"/>
+<rect width="1440" height="860" filter="url(#paper)" opacity=".09" style="mix-blend-mode:multiply"/>
+</svg>
